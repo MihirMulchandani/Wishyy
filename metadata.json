@@ -1,0 +1,6 @@
+{
+  "name": "Wishyy",
+  "description": "Create and share adorable pastel New Year, Birthday, and Anniversary greeting links with long heartfelt letters, custom bouquets, interactive cakes to blow out and cut, cute cartoon characters, and gentle melodies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
